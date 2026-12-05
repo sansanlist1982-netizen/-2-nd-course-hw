@@ -9,6 +9,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" >
+  <link rel="stylesheet" href="quiz.css">
+  <link rel="stylesheet" href="game-dialog.css">
 </head>
 
 <body>
@@ -136,7 +138,7 @@
       <div class="mini-games__info">
         <h3 class="mini-games__card-title">Угадай число</h3>
         <p class="mini-games__card-description">Попробуй угадать случайное число от 1 до 100.</p>
-        <a href="#" class="mini-games__card-btn">Играть!</a>
+        <a href="#" class="mini-games__card-btn" onclick="runGuessNumber(); return false;">Играть!</a>
       </div>
       <div class="mini-games__preview">
         <img src="img/games1.png" alt="Угадай число" class="mini-games__img">
@@ -149,7 +151,7 @@
       <div class="mini-games__info">
         <h3 class="mini-games__card-title">Простая арифметика</h3>
         <p class="mini-games__card-description">Попробуй решить простые арифметические задачи.</p>
-        <a href="#" class="mini-games__card-btn">Играть!</a>
+        <a href="#" class="mini-games__card-btn" onclick="runMathGame(); return false;">Играть!</a>
       </div>
       <div class="mini-games__preview">
         <img src="img/games2.png" alt="Угадай число" class="mini-games__img">
@@ -161,7 +163,7 @@
       <div class="mini-games__info">
         <h3 class="mini-games__card-title">Переверни текст</h3>
         <p class="mini-games__card-description">Попробуй ввести текст, который будет перевернут.</p>
-        <a href="#" class="mini-games__card-btn">Играть!</a>
+        <a href="#" class="mini-games__card-btn" onclick="runReverseText(); return false;">Играть!</a>
       </div>
       <div class="mini-games__preview">
         <img src="img/games3.png" alt="Угадай число" class="mini-games__img">
@@ -185,7 +187,7 @@
       <div class="mini-games__info">
         <h3 class="mini-games__card-title">Простая викторина</h3>
         <p class="mini-games__card-description">Отвечай на вопросы викторины<br> с вариантами ответов.</p>
-        <a href="#" class="mini-games__card-btn">Играть!</a>
+        <a href="#" class="mini-games__card-btn" onclick="runQuiz(); return false;">Играть!</a>
       </div>
       <div class="mini-games__preview">
         <img src="img/games5.png" alt="Угадай число" class="mini-games__img">
@@ -211,6 +213,11 @@
     <p> Все права защищены.</p>
 
   </footer>
+  <script src="game-dialog.js"></script>
+  <script src="guess-number.js"></script>
+  <script src="math-game.js"></script>
+  <script src="reverse-text.js"></script>
+  <script src="quiz.js"></script>
 </body>
 
 </html>
