@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Работа с DOM — домашнее задание 8</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <header class="header">
+      <h1 class="header__title">Работа с DOM</h1>
+      <p class="header__subtitle">Домашнее задание 8: скрытие текста, изменение стиля и содержимого, поиск элементов, добавление и удаление узлов.</p>
+    </header>
+
+    <div class="tasks-grid">
+
+      <section class="task" id="task-1">
+        <h2 class="task__title"><span>Задание 1</span>Скрытие и показ текста</h2>
+        <p class="task__desc">Кнопка скрывает заголовок, повторное нажатие показывает его снова.</p>
+        <div class="demo">
+          <h1 class="demo-title" id="toggle-title">Этот заголовок можно скрыть</h1>
+        </div>
+        <button class="demo-btn" id="toggle-btn" type="button">Скрыть</button>
+      </section>
+
+      <section class="task" id="task-2">
+        <h2 class="task__title"><span>Задание 2</span>Изменение стиля элемента</h2>
+        <p class="task__desc">Кнопка делает текст абзаца синим.</p>
+        <div class="demo">
+          <p id="color-text">Этот абзац меняет цвет по нажатию на кнопку.</p>
+        </div>
+        <button class="demo-btn" id="color-btn" type="button">Изменить цвет</button>
+      </section>
+
+      <section class="task" id="task-3">
+        <h2 class="task__title"><span>Задание 3</span>Динамическое изменение текста</h2>
+        <p class="task__desc">Кнопка меняет текст заголовка на «Привет, мир!».</p>
+        <div class="demo">
+          <h1 class="demo-title" id="text-title">Старый текст заголовка</h1>
+        </div>
+        <button class="demo-btn" id="text-btn" type="button">Изменить текст</button>
+      </section>
+
+      <section class="task" id="task-4">
+        <h2 class="task__title"><span>Задание 4</span>Поиск и изменение по классу</h2>
+        <p class="task__desc">Кнопка находит все элементы с классом description и меняет их текст на «Измененный текст».</p>
+        <div class="demo">
+          <p class="description">Первый элемент с классом description.</p>
+          <p class="description">Второй элемент с классом description.</p>
+          <p class="description">Третий элемент с классом description.</p>
+        </div>
+        <button class="demo-btn" id="class-btn" type="button">Изменить текст</button>
+      </section>
+
+      <section class="task" id="task-5">
+        <h2 class="task__title"><span>Задание 5</span>Работа с querySelectorAll</h2>
+        <p class="task__desc">Кнопка меняет текст только у абзацев с классом description на «Новый текст», остальные не трогает.</p>
+        <div class="demo">
+          <p class="description">Абзац с классом description.</p>
+          <p>Обычный абзац без класса.</p>
+          <p class="description">Ещё один абзац с классом description.</p>
+          <p>Ещё один обычный абзац.</p>
+        </div>
+        <button class="demo-btn" id="all-btn" type="button">Изменить текст</button>
+      </section>
+
+      <section class="task" id="task-6">
+        <h2 class="task__title"><span>Задание 6</span>Добавление элемента в DOM</h2>
+        <p class="task__desc">Кнопка создаёт новый абзац с текстом «Новый абзац» и добавляет его в конец документа.</p>
+        <div class="demo">
+          <p class="demo-hint">Новые абзацы появятся ниже, под всеми карточками.</p>
+        </div>
+        <button class="demo-btn" id="add-btn" type="button">Добавить элемент</button>
+      </section>
+
+      <section class="task" id="task-7">
+        <h2 class="task__title"><span>Задание 7</span>Удаление элемента</h2>
+        <p class="task__desc">Кнопка удаляет первый абзац с классом description.</p>
+        <div class="demo">
+          <p class="description">Первый абзац, который будет удалён.</p>
+          <p class="description">Второй абзац с классом description.</p>
+          <p>Обычный абзац без класса.</p>
+        </div>
+        <button class="demo-btn" id="remove-btn" type="button">Удалить элемент</button>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
