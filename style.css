@@ -1,4 +1,8 @@
 @charset "UTF-8";
+html {
+  scroll-behavior: smooth;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -429,6 +433,15 @@ body {
   display: grid;
   grid-template-columns: 1fr 1fr;
   max-height: 600px;
+  scroll-margin-top: 40px;
+}
+
+/* Фон страницы во время игры «Генератор случайных цветов» */
+body.color-game--active .hero-page,
+body.color-game--active .about-games,
+body.color-game--active .mini-games,
+body.color-game--active .footer {
+  background-color: transparent;
 }
 
 .mini-games__card:nth-child(even) .mini-games__info {
